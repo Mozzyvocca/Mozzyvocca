@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi there 👋, I'm Mozart
 
-<!--
-**Mozzyvocca/Mozzyvocca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Mozart, an Informatics student passionate about programming, Data Science, and Machine Learning.
 
-Here are some ideas to get you started:
+🐍 Learning Python and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Exploring Data Analysis and EDA.
+
+💻 Building personal projects and improving my skills.
+
+🚀 Always learning and exploring new technologies.
+
+Tech Stack
+
+Python · Pandas · NumPy · Matplotlib · Scikit-learn · Git
